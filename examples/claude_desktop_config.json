@@ -1,0 +1,1 @@
+{"mcpServers":{"ops":{"args":["-m","ops_mcp"],"command":"python3","env":{"PYTHONPATH":"/absolute/path/to/ops-mcp-server/src"}}}}

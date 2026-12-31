@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ops-mcp-server"
+version = "0.1.0"
+description = "MCP server exposing terminal/gate operations tools (site status, incidents, severity classification, escalations, metrics) for AI agents"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Jorge Perez" }]
+keywords = ["mcp", "model-context-protocol", "ai-agents", "operations", "incident-management"]
+dependencies = []
+
+[project.scripts]
+ops-mcp-server = "ops_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
